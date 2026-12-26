@@ -1,5 +1,5 @@
 // L'app si apre anche senza rete: i suoi file stanno in una copia sul telefono. I dati non passano di qui.
-const VERSIONE = '2s-studio-' + "4a0cc1224403"
+const VERSIONE = '2s-studio-' + "41037e966556"
 const FILE = ["./","assets/index-DN8f9QTG.js","assets/Editor-Cc6TpmMo.js","assets/geist-mono-cyrillic-ext-wght-normal-X_5orZeX.woff2","assets/geist-mono-cyrillic-wght-normal-DiZS0aHC.woff2","assets/geist-mono-latin-ext-wght-normal-Bwz-egvJ.woff2","assets/geist-mono-latin-wght-normal-XN7g48iV.woff2","assets/geist-mono-symbols2-wght-normal-CO5SzqOn.woff2","assets/geist-mono-vietnamese-wght-normal-DadHysG0.woff2","assets/index-Di6bdYDz.css","assets/inter-cyrillic-ext-wght-normal-msQlbvh4.woff2","assets/inter-cyrillic-wght-normal-2agz58b6.woff2","assets/inter-greek-ext-wght-normal-B3KD7d9_.woff2","assets/inter-greek-wght-normal-Cya7PFu9.woff2","assets/inter-latin-ext-wght-normal-D1UEuuI2.woff2","assets/inter-latin-wght-normal-B-_oQOMI.woff2","assets/inter-vietnamese-wght-normal-DhWuCktV.woff2","manifest.webmanifest","icone/icona-180.png","icone/icona-192.png","icone/icona-512.png"]
 
 self.addEventListener('install', (e) => {
